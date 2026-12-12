@@ -1,0 +1,128 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8FAFC;   /* нейтральный фон */
+    color: #1E293B;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px 48px;
+}
+
+h2 {
+    margin: 3rem 0 1.25rem;
+}
+
+/* ===== Задание 2: hero ===== */
+.hero {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1.5rem;
+    text-align: center;
+    color: white;
+    background-color: #1E1B4B; /* запасной цвет, если hero.jpg нет */
+    background-image:
+            linear-gradient(rgba(15, 23, 42, 0.7), rgba(124, 58, 237, 0.5)),
+            url('hero.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin: 0 0 1rem;
+    max-width: 700px;
+}
+
+.hero p {
+    font-size: 1.125rem;
+    margin: 0 0 1.5rem;
+    max-width: 540px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #A855F7;   /* акцентный */
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #7C3AED;
+}
+
+/* ===== Задание 1: карточки тарифов ===== */
+.plans {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.plan {
+    background-color: white;
+    border-radius: 14px;
+    padding: 24px;
+    border-top: 4px solid #A855F7;   /* акцентный */
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.plan:hover {
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
+    transform: translateY(-4px);
+}
+
+.plan-main {
+    border-top-color: #7C3AED;       /* основной */
+}
+
+.plan h3 {
+    margin: 0 0 8px;
+    color: #7C3AED;
+}
+
+.plan-price {
+    font-size: 1.75rem;
+    font-weight: bold;
+    margin: 0 0 8px;
+}
+
+/* ===== Задание 3: Glassmorphism ===== */
+.glass-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 320px;
+    padding: 24px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #7C3AED, #EC4899, #F59E0B);
+}
+
+.glass-card {
+    max-width: 340px;
+    padding: 32px;
+    color: white;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+}
+
+.glass-card h3 {
+    margin: 0 0 8px;
+}
+
+.glass-card p {
+    margin: 0;
+}
